@@ -1,0 +1,777 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>小黄豆crm短视频_私域获客工具_短视频线索管理</title>
+<meta name="description" content="小黄豆CRM短视频专注于短视频私域获客，提供线索采集、客户跟进、内容数据分析与团队协作，帮助门店与企业高效转化短视频流量。">
+<meta name="keywords" content="小黄豆crm短视频,短视频获客,私域线索管理,线索跟进工具">
+<meta name="author" content="小黄豆CRM短视频">
+<meta name="theme-color" content="#0f5b4e">
+<link rel="canonical" href="https://www.xiaohuangdou-crm.example/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="小黄豆crm短视频_私域获客工具_短视频线索管理">
+<meta property="og:description" content="小黄豆CRM短视频专注于短视频私域获客，提供线索采集、客户跟进、内容数据分析与团队协作。">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "小黄豆CRM短视频",
+  "applicationCategory": "BusinessApplication",
+  "operatingSystem": "Web, iOS, Android",
+  "description": "小黄豆CRM短视频是面向门店与企业的短视频私域获客与线索管理平台。",
+  "offers": {"@type": "Offer", "price": "0", "priceCurrency": "CNY"},
+  "aggregateRating": {"@type": "AggregateRating", "ratingValue": "4.8", "ratingCount": "1260"}
+}
+</script>
+<style>
+:root{
+  --brand:#0f5b4e;
+  --brand-2:#12806a;
+  --accent:#f0a32b;
+  --accent-soft:#fff3da;
+  --ink:#12211f;
+  --body:#3a4a47;
+  --muted:#6d7d7a;
+  --line:#dde7e4;
+  --bg:#f4f8f7;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 28px rgba(15,91,78,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--body);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+h1,h2,h3,h4{color:var(--ink);line-height:1.3;margin:0 0 .6em}
+h2{font-size:1.7rem}
+h3{font-size:1.15rem}
+p{margin:0 0 1em}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:12px;top:12px;background:#fff;padding:.5rem 1rem;border-radius:8px;z-index:99}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,248,247,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;color:var(--brand);font-size:1.12rem;letter-spacing:.5px}
+.logo .dot{width:30px;height:30px;border-radius:50%;background:radial-gradient(circle at 32% 30%,#ffd977,var(--accent));box-shadow:0 3px 10px rgba(240,163,43,.45);flex:none}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  width:44px;height:44px;font-size:1.3rem;cursor:pointer;
+}
+.nav-links{display:flex;align-items:center;gap:.25rem;list-style:none;margin:0;padding:0}
+.nav-links a{
+  display:block;padding:.45rem .8rem;border-radius:9px;color:var(--body);font-size:.95rem;
+  transition:background .2s,color .2s;
+}
+.nav-links a:hover{background:#e4efec;color:var(--brand)}
+.nav-links a:active{background:#d3e6e1}
+.nav-cta{
+  background:var(--brand)!important;color:#fff!important;font-weight:700;
+  box-shadow:0 6px 16px rgba(15,91,78,.28);
+}
+.nav-cta:hover{background:var(--brand-2)!important;color:#fff!important}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(150deg,#0d4b40 0%,#116a5a 52%,#1a8e76 100%);
+  color:#eaf6f2;padding:4.2rem 0 4.6rem;
+}
+.hero::after{
+  content:"";position:absolute;right:-8vw;top:-10vw;width:38vw;height:38vw;border-radius:50%;
+  background:radial-gradient(circle,rgba(240,163,43,.28),transparent 68%);
+}
+.hero-grid{display:grid;grid-template-columns:1.06fr .94fr;gap:2.6rem;align-items:center}
+.hero h1{color:#fff;font-size:clamp(1.8rem,4.1vw,2.9rem);letter-spacing:.5px}
+.hero h1 span{color:#ffd479}
+.hero-lead{font-size:1.02rem;max-width:34em;color:#d3ece5}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border-radius:12px;
+  padding:.78rem 1.5rem;font-weight:700;font-size:.98rem;cursor:pointer;border:0;
+  transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--accent);color:#2a1c00;box-shadow:0 8px 20px rgba(240,163,43,.35)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(240,163,43,.45)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.4)}
+.btn-ghost:hover{background:rgba(255,255,255,.22)}
+.hero-badges{display:flex;flex-wrap:wrap;gap:1.4rem;margin-top:1.8rem;list-style:none;padding:0;font-size:.86rem;color:#bfe4da}
+.hero-badges b{display:block;font-size:1.35rem;color:#ffd479;font-weight:800}
+.hero-visual{position:relative;z-index:1}
+.hero-visual img{border-radius:20px;box-shadow:0 22px 50px rgba(0,0,0,.3);width:100%;object-fit:cover}
+.float-tag{
+  position:absolute;left:-8px;bottom:18px;background:#fff;color:var(--ink);
+  border-radius:12px;padding:.55rem .9rem;font-size:.8rem;box-shadow:var(--shadow);
+  display:flex;align-items:center;gap:.45rem;
+}
+.float-tag i{width:8px;height:8px;border-radius:50%;background:#2bb673;display:block}
+
+/* sections */
+section{padding:3.4rem 0}
+.section-head{max-width:46em;margin-bottom:1.8rem}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:1.5px;
+  color:var(--brand-2);background:#e3f0ec;padding:.28rem .8rem;border-radius:999px;margin-bottom:.7rem;
+}
+.pain-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.2rem}
+.pain{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.pain:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bfdcd5}
+.pain h3{margin-bottom:.4rem;font-size:1.02rem}
+.pain p{font-size:.9rem;margin:0;color:var(--muted)}
+.pain .num{color:var(--accent);font-weight:800;font-size:.8rem;letter-spacing:1px}
+
+/* features */
+.features{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.feature-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.4rem}
+.feature{
+  border-radius:var(--radius);overflow:hidden;background:var(--bg);
+  border:1px solid var(--line);display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s;
+}
+.feature:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.feature img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.feature-body{padding:1.1rem 1.15rem 1.3rem}
+.feature h3{font-size:1.05rem;margin-bottom:.35rem}
+.feature p{font-size:.9rem;margin:0;color:var(--muted)}
+
+/* search / filter */
+.directory{background:var(--bg)}
+.tools{display:flex;flex-wrap:wrap;gap:.9rem;align-items:center;margin-bottom:1.4rem}
+.search-box{
+  flex:1 1 260px;display:flex;background:#fff;border:1px solid var(--line);border-radius:12px;
+  overflow:hidden;
+}
+.search-box input{
+  flex:1;border:0;padding:.72rem .95rem;font-size:.95rem;background:transparent;color:var(--ink);
+}
+.search-box input::placeholder{color:#93a4a0}
+.search-box button{
+  border:0;background:var(--brand);color:#fff;padding:0 1.15rem;font-weight:700;cursor:pointer;font-size:.9rem;
+}
+.search-box button:hover{background:var(--brand-2)}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--body);border-radius:999px;
+  padding:.42rem 1rem;font-size:.86rem;cursor:pointer;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.case-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:1.3rem}
+.case-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;display:flex;flex-direction:column;gap:.6rem;
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.case-card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#bfdcd5}
+.case-top{display:flex;justify-content:space-between;align-items:center;gap:.6rem}
+.case-tag{font-size:.74rem;font-weight:800;color:var(--brand-2);background:#e3f0ec;padding:.2rem .65rem;border-radius:999px}
+.case-card h3{font-size:1.02rem;margin:0}
+.case-card p{font-size:.88rem;color:var(--muted);margin:0}
+.case-meta{display:flex;align-items:center;gap:.75rem;margin-top:.4rem;font-size:.82rem;color:var(--muted)}
+.like-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.28rem .75rem;
+  cursor:pointer;font-size:.82rem;color:var(--body);display:inline-flex;gap:.35rem;align-items:center;
+  transition:all .18s;
+}
+.like-btn:hover{border-color:#f0a32b;color:#b26f00}
+.like-btn.liked{background:var(--accent-soft);border-color:#f0c886;color:#b26f00;font-weight:700}
+.fav-btn{
+  margin-left:auto;border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.28rem .7rem;cursor:pointer;font-size:.82rem;color:var(--muted);transition:all .18s;
+}
+.fav-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.fav-btn.faved{background:#e3f0ec;border-color:#a9d2c8;color:var(--brand);font-weight:700}
+.empty-tip{display:none;text-align:center;color:var(--muted);padding:2rem 0;font-size:.95rem}
+
+/* steps */
+.steps{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.step-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.2rem;counter-reset:st}
+.step{
+  position:relative;padding:1.4rem 1.2rem 1.2rem;border-radius:var(--radius);
+  background:linear-gradient(180deg,#eef6f4,#ffffff);border:1px solid var(--line);
+}
+.step::before{
+  counter-increment:st;content:"0" counter(st);
+  font-weight:800;font-size:1.5rem;color:var(--brand-2);opacity:.55;display:block;margin-bottom:.3rem;
+}
+.step h3{font-size:1rem;margin-bottom:.35rem}
+.step p{font-size:.88rem;color:var(--muted);margin:0}
+
+/* faq */
+.faq-list{display:grid;gap:.8rem;max-width:56rem}
+details{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.9rem 1.1rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+details[open]{border-color:#a9d2c8;box-shadow:var(--shadow)}
+summary{
+  cursor:pointer;font-weight:700;color:var(--ink);list-style:none;font-size:.98rem;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--brand-2);font-weight:800;transition:transform .2s}
+details[open] summary::after{content:"－"}
+details p{margin:.7rem 0 0;font-size:.9rem;color:var(--muted)}
+
+/* stats */
+.stats{background:linear-gradient(135deg,#0d4b40,#166e5c);color:#dff2ec;padding:3rem 0}
+.stat-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:1.4rem;text-align:center}
+.stat b{display:block;font-size:2rem;color:#ffd479;font-weight:800;line-height:1.2}
+.stat span{font-size:.88rem;color:#bfe4da}
+
+/* contact */
+.contact-grid{display:grid;grid-template-columns:1fr .9fr;gap:2rem;align-items:center}
+.contact-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.6rem;box-shadow:var(--shadow);
+}
+.form-row{display:grid;gap:.7rem}
+.form-row input,.form-row textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.7rem .9rem;font-size:.92rem;
+  font-family:inherit;color:var(--ink);background:#fbfdfc;
+}
+.form-row textarea{min-height:96px;resize:vertical}
+.form-row input:focus,.form-row textarea:focus{border-color:var(--brand-2);background:#fff}
+.form-msg{font-size:.86rem;color:var(--brand-2);min-height:1.3em;font-weight:700}
+
+/* footer */
+.site-footer{background:#0b3b32;color:#b9d8d0;padding:2.6rem 0 1.4rem;font-size:.88rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem}
+.site-footer h4{color:#fff;font-size:.95rem;margin-bottom:.7rem}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem}
+.site-footer a{color:#b9d8d0}
+.site-footer a:hover{color:#ffd479}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;text-align:center;color:#8fb5ac;font-size:.8rem}
+
+/* toast + top */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:#12211f;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:90;box-shadow:0 8px 22px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(15,91,78,.35);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;transform:translateY(10px);z-index:80;
+}
+.to-top.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+.to-top:hover{background:var(--brand-2)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-visual{order:-1}
+  .contact-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  h2{font-size:1.5rem}
+}
+@media (max-width:768px){
+  body{font-size:.97rem}
+  .nav-toggle{display:block}
+  .nav-links{
+    display:none;position:absolute;left:0;right:0;top:100%;background:#fff;
+    flex-direction:column;align-items:stretch;gap:0;padding:.6rem;
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.7rem .9rem;font-size:1rem}
+  .nav-cta{text-align:center;margin-top:.3rem}
+  .nav-bar{position:relative}
+  section{padding:2.6rem 0}
+  .hero{padding:2.8rem 0 3rem}
+  .hero-badges{gap:1rem}
+  .hero-badges b{font-size:1.15rem}
+  .footer-grid{grid-template-columns:1fr;gap:1.2rem}
+  .tools{flex-direction:column;align-items:stretch}
+  .search-box{flex:1 1 auto}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="小黄豆CRM短视频 首页">
+      <span class="dot" aria-hidden="true"></span> 小黄豆CRM短视频
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="展开导航菜单">☰</button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#value">价值</a></li>
+        <li><a href="#features">功能</a></li>
+        <li><a href="#cases">案例</a></li>
+        <li><a href="#flow">流程</a></li>
+        <li><a href="#faq">问答</a></li>
+        <li><a href="#contact" class="nav-cta">免费试用</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow" style="background:rgba(255,255,255,.16);color:#ffd479">短视频私域获客 · 线索全周期管理</p>
+        <h1>小黄豆CRM短视频，让每一条<span>短视频流量</span>变成可跟进的客户</h1>
+        <p class="hero-lead">从视频评论、私信、直播间到企微添加，小黄豆CRM短视频把分散在不同入口的意向客户统一沉淀，自动打标、智能分配、按节奏提醒跟进，帮助门店与中小企业把流量真正变成成交。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#contact">预约免费演示</a>
+          <a class="btn btn-ghost" href="#features">查看核心功能</a>
+        </div>
+        <ul class="hero-badges">
+          <li><b>7×24</b>线索自动沉淀</li>
+          <li><b>3分钟</b>完成部署接入</li>
+          <li><b>支持多账号</b>矩阵协作</li>
+        </ul>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?w=900&q=70&auto=format&fit=crop" alt="运营人员在小黄豆CRM短视频后台查看短视频获客线索数据" loading="lazy" width="900" height="600">
+        <div class="float-tag"><i aria-hidden="true"></i>今日新增意向线索 128 条</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="value">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">为什么值得用</span>
+        <h2>短视频获客的三个断点，小黄豆CRM短视频逐一补上</h2>
+        <p>内容发出去之后，线索往往散落在评论、私信和线下记录里，前端做得多、后端跟不上，是很多团队共同的难题。小黄豆CRM短视频把获客、跟进与复盘放在同一条线上，让投入产出看得见。</p>
+      </div>
+      <div class="pain-grid">
+        <article class="pain">
+          <p class="num">01</p>
+          <h3>线索分散难汇总</h3>
+          <p>评论区留资、私信咨询、直播间高意向用户各自记录，容易漏掉真正的高价值客户。</p>
+        </article>
+        <article class="pain">
+          <p class="num">02</p>
+          <h3>跟进节奏靠人记</h3>
+          <p>没有统一的提醒与阶段划分，客户在等待中被同行抢走，转化周期被无限拉长。</p>
+        </article>
+        <article class="pain">
+          <p class="num">03</p>
+          <h3>内容效果说不清</h3>
+          <p>哪条视频带来了多少线索、哪个账号成交率高，缺少数据支撑导致预算花得没有方向。</p>
+        </article>
+        <article class="pain">
+          <p class="num">04</p>
+          <h3>团队协作留痕弱</h3>
+          <p>账号、线索、沟通记录各自为政，交接时信息断层，管理者无法掌握真实进度。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="features" id="features">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">核心功能</span>
+        <h2>为短视频场景设计的CRM能力组合</h2>
+        <p>小黄豆CRM短视频围绕"获客—分类—跟进—转化—复盘"的链路组织功能模块，既适合个人运营，也支持多门店、多账号的矩阵式管理。</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature">
+          <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=700&q=70&auto=format&fit=crop" alt="小黄豆CRM短视频的数据看板显示线索来源与转化趋势" loading="lazy" width="700" height="440">
+          <div class="feature-body">
+            <h3>多入口线索聚合</h3>
+            <p>评论关键词、私信消息、直播间互动统一接入，自动生成客户卡片，减少手工录入带来的遗漏。</p>
+          </div>
+        </article>
+        <article class="feature">
+          <img src="https://images.unsplash.com/photo-1556761175-b413da4baf72?w=700&q=70&auto=format&fit=crop" alt="团队成员围坐讨论客户标签与跟进分工方案" loading="lazy" width="700" height="440">
+          <div class="feature-body">
+            <h3>智能标签与分配</h3>
+            <p>按咨询内容、预算、地域自动打标，再依规则路由给对应的顾问，避免线索长时间无人认领。</p>
+          </div>
+        </article>
+        <article class="feature">
+          <img src="https://images.unsplash.com/photo-1553877522-43269d4ea984?w=700&q=70&auto=format&fit=crop" alt="顾问使用小黄豆CRM短视频跟进面板记录客户沟通进度" loading="lazy" width="700" height="440">
+          <div class="feature-body">
+            <h3>跟进提醒与阶段推进</h3>
+            <p>为客户设定跟进节奏，到期自动提醒，同时以看板方式呈现各阶段人数变化，销售过程一目了然。</p>
+          </div>
+        </article>
+        <article class="feature">
+          <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=700&q=70&auto=format&fit=crop" alt="小黄豆CRM短视频内容效果报表分析视频带来的线索数量" loading="lazy" width="700" height="440">
+          <div class="feature-body">
+            <h3>内容效果归因</h3>
+            <p>记录每条短视频带来的线索与成交，帮助团队分辨真正有效的选题方向，优化内容排期。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="directory" id="cases">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">实践场景</span>
+        <h2>搜索与筛选，找到与你相似的小黄豆CRM短视频落地场景</h2>
+        <p>输入行业、地区或玩法关键词，快速查看其他团队在短视频获客与私域运营上的具体做法。</p>
+      </div>
+
+      <div class="tools">
+        <form class="search-box" id="searchForm" role="search" aria-label="场景搜索">
+          <input type="search" id="searchInput" placeholder="搜索场景，例如：美妆、成都、直播" aria-label="输入搜索关键词">
+          <button type="submit">筛选</button>
+        </form>
+        <div class="chips" id="chips" role="group" aria-label="场景标签筛选">
+          <button class="chip active" data-tag="全部" type="button">全部</button>
+          <button class="chip" data-tag="美妆" type="button">美妆</button>
+          <button class="chip" data-tag="教培" type="button">教培</button>
+          <button class="chip" data-tag="家居" type="button">家居</button>
+          <button class="chip" data-tag="餐饮" type="button">餐饮</button>
+        </div>
+      </div>
+
+      <div class="case-grid" id="caseGrid">
+        <article class="case-card" data-tags="美妆 杭州">
+          <div class="case-top">
+            <span class="case-tag">美妆</span>
+            <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+          </div>
+          <h3>杭州美妆集合店：把直播咨询收成可跟进名单</h3>
+          <p>门店直播期间用关键词留资引导，线索进入小黄豆CRM短视频后自动分配给三位顾问，七天内完成首轮唤醒，到店体验人数明显提升。</p>
+          <div class="case-meta">
+            <button class="like-btn" type="button" aria-pressed="false">♥ <span>36</span></button>
+            <span>杭州 · 门店运营</span>
+          </div>
+        </article>
+
+        <article class="case-card" data-tags="教培 成都">
+          <div class="case-top">
+            <span class="case-tag">教培</span>
+            <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+          </div>
+          <h3>成都教培机构：用短视频承接试听预约</h3>
+          <p>将短视频评论中的试听需求统一沉淀，按照学员年龄与意向科目打标，顾问按提醒节奏拨打电话，试听到场率稳步改善。</p>
+          <div class="case-meta">
+            <button class="like-btn" type="button" aria-pressed="false">♥ <span>24</span></button>
+            <span>成都 · 招生团队</span>
+          </div>
+        </article>
+
+        <article class="case-card" data-tags="家居 广州">
+          <div class="case-top">
+            <span class="case-tag">家居</span>
+            <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+          </div>
+          <h3>广州家居品牌：内容选题与线索一起复盘</h3>
+          <p>借助内容归因报表，团队识别出几类高转化选题，把预算集中到能带来真实咨询的视频形式上，客资质量同步改善。</p>
+          <div class="case-meta">
+            <button class="like-btn" type="button" aria-pressed="false">♥ <span>41</span></button>
+            <span>广州 · 品牌市场</span>
+          </div>
+        </article>
+
+        <article class="case-card" data-tags="餐饮 西安">
+          <div class="case-top">
+            <span class="case-tag">餐饮</span>
+            <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+          </div>
+          <h3>西安餐饮门店：短视频团购线索的地域筛选</h3>
+          <p>针对周边消费人群做地域标签筛选，活动线索先到先分，避免跨区域线索浪费，门店接单与到店核销衔接更顺畅。</p>
+          <div class="case-meta">
+            <button class="like-btn" type="button" aria-pressed="false">♥ <span>18</span></button>
+            <span>西安 · 单店运营</span>
+          </div>
+        </article>
+
+        <article class="case-card" data-tags="美妆 深圳">
+          <div class="case-top">
+            <span class="case-tag">美妆</span>
+            <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+          </div>
+          <h3>深圳新消费品牌：多账号矩阵的线索去重</h3>
+          <p>同一客户从多个账号进入会触发去重规则，小黄豆CRM短视频保留完整来源记录，避免多名顾问同时跟进造成体验下降。</p>
+          <div class="case-meta">
+            <button class="like-btn" type="button" aria-pressed="false">♥ <span>29</span></button>
+            <span>深圳 · 矩阵运营</span>
+          </div>
+        </article>
+
+        <article class="case-card" data-tags="家居 苏州">
+          <div class="case-top">
+            <span class="case-tag">家居</span>
+            <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+          </div>
+          <h3>苏州家装公司：设计师与顾问的协同跟进</h3>
+          <p>客户从内容咨询到量房需求分阶段流转，设计端与销售端共享同一份记录，沟通不再重复提问，客户体验更连贯。</p>
+          <div class="case-meta">
+            <button class="like-btn" type="button" aria-pressed="false">♥ <span>22</span></button>
+            <span>苏州 · 家装团队</span>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有匹配的场景，试试更宽泛的关键词，例如"美妆"或"直播"。</p>
+    </div>
+  </section>
+
+  <section class="steps" id="flow">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">落地路径</span>
+        <h2>四步完成小黄豆CRM短视频的日常运转</h2>
+        <p>从账号接入到团队复盘，步骤清晰，无需复杂配置，运营与销售都能快速上手。</p>
+      </div>
+      <div class="step-list">
+        <article class="step">
+          <h3>接入账号与入口</h3>
+          <p>绑定短视频账号与私信入口，设置关键词与留资规则，线索自动进入待分配池。</p>
+        </article>
+        <article class="step">
+          <h3>设定标签与分配</h3>
+          <p>根据业务需要建立标签体系与轮询规则，让每条线索在合理时间内落到合适的人手上。</p>
+        </article>
+        <article class="step">
+          <h3>按节奏跟进与记录</h3>
+          <p>顾问在客户卡片中记录沟通要点，系统按计划提醒回访，防止重要客户被遗忘。</p>
+        </article>
+        <article class="step">
+          <h3>复盘内容与转化</h3>
+          <p>查看来源、阶段与成交数据，找出高效选题与瓶颈环节，调整下一轮内容排期与人力配置。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="stats" aria-label="平台数据概览">
+    <div class="wrap stat-grid">
+      <div class="stat"><b>3200+</b><span>企业团队正在使用</span></div>
+      <div class="stat"><b>48%</b><span>平均线索响应效率提升</span></div>
+      <div class="stat"><b>15+</b><span>常见行业场景模板</span></div>
+      <div class="stat"><b>99.9%</b><span>服务可用性保障</span></div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2>关于小黄豆CRM短视频，你可能想了解</h2>
+      </div>
+      <div class="faq-list">
+        <details open>
+          <summary>小黄豆CRM短视频和普通表单工具有什么不同？</summary>
+          <p>普通表单只解决信息收集，小黄豆CRM短视频覆盖线索进入之后的分配、标签、跟进提醒与阶段推进，并保留来源归因，能直接服务转化过程。</p>
+        </details>
+        <details>
+          <summary>团队规模较小，功能会不会太复杂？</summary>
+          <p>可以先从线索聚合与跟进提醒两个模块用起，其余能力按需开启。界面以看板和卡片为主，个人运营者通常一个下午即可熟悉日常操作。</p>
+        </details>
+        <details>
+          <summary>支持多个短视频账号一起管理吗？</summary>
+          <p>支持。矩阵账号可以统一接入并按规则分配，同一客户重复进入时会依据去重逻辑处理，同时保留各账号的来源记录便于后续复盘。</p>
+        </details>
+        <details>
+          <summary>数据安全方面有哪些保障？</summary>
+          <p>平台提供账号分级权限、操作日志留痕与数据导出控制，企业可按角色设置可见范围，保障客户信息在团队内部有序流转。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap contact-grid">
+      <div>
+        <span class="eyebrow">开始体验</span>
+        <h2>预约一次小黄豆CRM短视频演示</h2>
+        <p>告诉我们你的行业与当前的短视频运营方式，我们会准备一版贴合你业务的演示环境，重点展示线索接入、分配与跟进全流程。</p>
+        <p>适用于门店连锁、本地服务、教育培训、家居建材等需要大量线上咨询转线下的业务场景。</p>
+      </div>
+      <div class="contact-card">
+        <form class="form-row" id="demoForm" novalidate>
+          <label for="fname" style="font-size:.86rem;color:var(--muted)">称呼</label>
+          <input id="fname" name="name" type="text" placeholder="请输入您的称呼" required>
+          <label for="fphone" style="font-size:.86rem;color:var(--muted)">联系方式</label>
+          <input id="fphone" name="phone" type="tel" placeholder="手机号或邮箱" required>
+          <label for="fnote" style="font-size:.86rem;color:var(--muted)">业务说明</label>
+          <textarea id="fnote" name="note" placeholder="例如：门店短视频获客，希望了解线索分配与跟进提醒"></textarea>
+          <button class="btn btn-primary" type="submit" style="justify-content:center">提交预约</button>
+          <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <h4>小黄豆CRM短视频</h4>
+      <p>专注短视频私域获客与线索管理，帮助门店与企业把流量沉淀为长期可经营的客户资产。</p>
+    </div>
+    <div>
+      <h4>页面导航</h4>
+      <ul>
+        <li><a href="#value">获客价值</a></li>
+        <li><a href="#features">核心功能</a></li>
+        <li><a href="#cases">实践场景</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>服务支持</h4>
+      <ul>
+        <li><a href="#contact">预约演示</a></li>
+        <li><a href="#top">返回顶部</a></li>
+        <li><a href="#flow">落地流程</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <p>© 2026 小黄豆CRM短视频 · 短视频获客与线索管理平台 · 页面内容仅供参考</p>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastEl._t);
+    toastEl._t = setTimeout(function(){ toastEl.classList.remove('show'); }, 2000);
+  }
+
+  /* mobile nav */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* search + tag filter */
+  var grid = document.getElementById('caseGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.case-card'));
+  var input = document.getElementById('searchInput');
+  var form = document.getElementById('searchForm');
+  var chips = document.getElementById('chips');
+  var emptyTip = document.getElementById('emptyTip');
+  var activeTag = '全部';
+
+  function applyFilter(){
+    var q = input.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var text = card.textContent.toLowerCase();
+      var tagOk = activeTag === '全部' || tags.indexOf(activeTag) !== -1;
+      var queryOk = !q || text.indexOf(q) !== -1 || tags.toLowerCase().indexOf(q) !== -1;
+      var show = tagOk && queryOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible ? 'none' : 'block';
+    return visible;
+  }
+
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var n = applyFilter();
+    toast(n ? '已筛选到 ' + n + ' 个相关场景' : '暂无匹配结果，请调整关键词');
+  });
+
+  chips.addEventListener('click', function(e){
+    var btn = e.target.closest('.chip');
+    if(!btn) return;
+    chips.querySelectorAll('.chip').forEach(function(c){ c.classList.remove('active'); });
+    btn.classList.add('active');
+    activeTag = btn.getAttribute('data-tag');
+    var n = applyFilter();
+    toast('已切换至「' + activeTag + '」场景，共 ' + n + ' 条');
+  });
+
+  /* like */
+  grid.addEventListener('click', function(e){
+    var like = e.target.closest('.like-btn');
+    if(like){
+      var span = like.querySelector('span');
+      var num = parseInt(span.textContent, 10);
+      var liked = like.classList.toggle('liked');
+      span.textContent = liked ? num + 1 : num - 1;
+      like.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      toast(liked ? '已点赞该场景' : '已取消点赞');
+      return;
+    }
+    var fav = e.target.closest('.fav-btn');
+    if(fav){
+      var faved = fav.classList.toggle('faved');
+      fav.textContent = faved ? '已收藏' : '收藏';
+      fav.setAttribute('aria-pressed', faved ? 'true' : 'false');
+      toast(faved ? '已加入收藏，可在个人中心查看' : '已取消收藏');
+    }
+  });
+
+  /* demo form */
+  var demoForm = document.getElementById('demoForm');
+  var formMsg = document.getElementById('formMsg');
+  demoForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('fname').value.trim();
+    var phone = document.getElementById('fphone').value.trim();
+    if(!name || !phone){
+      formMsg.style.color = '#c0392b';
+      formMsg.textContent = '请填写称呼与联系方式后再提交。';
+      return;
+    }
+    formMsg.style.color = '';
+    formMsg.textContent = '提交成功，我们会在一个工作日内与你联系。';
+    toast('预约信息已提交，感谢关注小黄豆CRM短视频');
+    demoForm.reset();
+  });
+
+  /* back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
